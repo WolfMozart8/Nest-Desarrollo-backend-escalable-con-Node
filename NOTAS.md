@@ -4,3 +4,6 @@
 
 ### 34. Desactivar Prettier
 - Se remueve prettier con el comando `yarn remove prettier` para evitar errores 
+
+### 38. Pipes
+- Los pipes pueden transformar datos, así se evita convertir un string (como id de en get) a un número de manera manual
