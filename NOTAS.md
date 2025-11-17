@@ -3,3 +3,7 @@
 
 ### 46 - Pipe: ParseUUIDPipe
 - Los pipes se pueden instanciar para usar opciones adicionales, por ejemplo: se puede user `new ParseUUIDPipe({ version: 4 })`
+
+### 47 - DTO: Data Transfer Object
+- Se recomienda que los DTO sean siempre clases y no interfaces
+- Se recomienda que los DTO siempre tengan atributos como readonly
