@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
+import { BadRequestException, HttpStatus, Injectable, NotFoundException } from '@nestjs/common';
 import {v4 as uuid} from 'uuid';
 import { Car } from './interfaces/car.interface';
 import { CreateCarDto } from './dto/create-car.dto';
@@ -68,4 +68,21 @@ export class CarsService {
 
         return carDB;
     }
+
+    delete (id: string) {
+        const car = this.findOneById(id);
+        this.cars = this.cars.filter(car => car.id !== id);
+    }
+    
+    // MI INTENTO
+    // delete (id: string) {
+
+    //     let carDB = this.cars.find(car => car.id === id);
+
+    //     if (!carDB) throw new NotFoundException();
+
+    //     this.cars = this.cars.filter(car => car.id !== id);
+
+    //     return HttpStatus.OK;
+    // }
 }
