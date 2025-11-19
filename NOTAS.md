@@ -7,3 +7,6 @@
 ### 47 - DTO: Data Transfer Object
 - Se recomienda que los DTO sean siempre clases y no interfaces
 - Se recomienda que los DTO siempre tengan atributos como readonly
+
+### 49 - Pipes Globales - A nivel de Aplicación
+- Se mueve `ValidationPipe` desde metodo POST al controller, para después moverlo al `main.ts` y dejarlo de forma global
