@@ -75,4 +75,8 @@ export class CarsService {
 
     //     return HttpStatus.OK;
     // }
+
+    fillCarsWithSeedData(cars: Car[]) {
+        this.cars = cars;
+    }
 }
